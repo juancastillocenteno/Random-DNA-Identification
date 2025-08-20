@@ -1,0 +1,10 @@
+import random
+
+# Definimos las 4 bases del ADN
+bases = ["A", "T", "G", "C"]
+
+# Generamos una secuencia de 500 bases
+secuencia = "".join(random.choices(bases, k=5000))
+
+print(secuencia)
+print(f"Longitud: {len(secuencia)}")
